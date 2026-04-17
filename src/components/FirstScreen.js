@@ -1,0 +1,43 @@
+import React from 'react';
+
+import {Text, View, StyleSheet, Image} from 'react-native';
+
+const FirstScreen = () => {
+
+  return (
+    <View style={styles.container}>
+      <Text style={styles.paragraphStyle}>
+        Content Loaded from First Screen
+      </Text>
+      <Image
+        style={styles.logoStyle}
+        source={{
+          uri:
+            'https://raw.githubusercontent.com/AboutReact/sampleresource/master/old_logo.png',
+        }}
+      />
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    backgroundColor: 'white',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 24,
+  },
+  paragraphStyle: {
+    margin: 24,
+    marginTop: 0,
+    fontSize: 14,
+    fontWeight: 'bold',
+    textAlign: 'center',
+  },
+  logoStyle: {
+    height: 50,
+    width: 50,
+  },
+});
+
+export default FirstScreen;
